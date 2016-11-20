@@ -2,8 +2,10 @@ On window, paths looks bad, and are not agreeable to type. On, Linux, it's diffe
 
 # Example on window
 
-`~/folder/file.txt` => `C:\Users\<username>\folder\file.txt`
-`C:\users\math\here` => `C:\users\math\here`
+|    Friendly form     |             Computer form             |
+|----------------------|---------------------------------------|
+| `~/folder/file.txt`  | `C:\Users\<username>\folder\file.txt` |
+| `C:\Users\math\here` | `C:\Users\math\here`                  |
 
 
 For now, that's all (more is coming)
