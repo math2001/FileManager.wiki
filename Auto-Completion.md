@@ -26,6 +26,6 @@ If you want to create a new script, you're going to have to type `scripts/coffee
 
 ### Options
 
-- `case_sensitive`: define if the completion case sensitive. (default to `false`)
-- `complete_with_files_too`: If you want the auto completion to complete with files also (default to `true`)
+- `case_sensitive`: defines if the completion case sensitive. (default to `false`)
+- `complete_with_files_too`: If you want the auto completion to use complete with files too (default to `true`)
 - `pick_first`: only relevant if `complete_with_files_too` is `true`. Define what to choose first if at least one folder and one file are available for completion. The valid values: `files`, `folders` or `null`. (default to `folders`)
