@@ -1,5 +1,3 @@
-# Auto completions
-
 All the input that are created from File Manager has an auto completions system. There is few things that you can change, but let's start with the beginning.
 
 Say you have the following structure:
