@@ -1,6 +1,8 @@
 This page will list every command available and explain what they do with *every single* options.
 
-# Create
+**Warning**: *this wiki is a work in progress. It is far from being completed.*
+
+# Create (`fm_create`)
 
 You can access it from 2 different ways:
 
@@ -75,9 +77,31 @@ All the input that are created from File Manager has an auto completions system.
 
 As you probably noticed, when you create a file, there is in the side bar a message, like this
 
-`Creating at ...`
+`Creating at <path>`
 
+And the path is in *computer friendly form* ([more info][type-of-path]), but you can change it so it is in a *user friendly form*.
 
+```json
+"log_in_status_bar": "user" // either "computer", "user", or false
+```
 
-[type-of-path]: https://github.com/math2001/FileManager/wiki/type-of-path
+If it is set to `false`, it will be disabled.
+
+## The "browser"
+
+If you try to create a file that already exists, it will simply open it. But what happens if you try to create a **folder** that already exists? Well it's going to show up a quick panel with the folders and the files listed. If you pick a file, it will open it. If you pick a folder, it will reopen the browser listing all the items of this folder. 
+
+There is two more option. The first one is `..`, to go up of one folder, and the other one is: `create form here`. If you pick this option, it will simply reopen the input panel from your position in the browser.
+
+## Examples
+
+For those examples, let's admit that you have the following structure.
+
+*working in progress*
+
+# Rename (`fm_rename`)
+
+There is not much to explain here.
+
 [auto-completion]: https://github.com/math2001/FileManager/wiki/Auto-Completion
+[type-of-path]: https://github.com/math2001/FileManager/wiki/type-of-path
