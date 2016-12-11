@@ -89,7 +89,7 @@ If it is set to `false`, it will be disabled.
 
 ## The "browser"
 
-If you try to create a file that already exists, it will simply open it. But what happens if you try to create a **folder** that already exists? Well it's going to show up a quick panel with the folders and the files listed. If you pick a file, it will open it. If you pick a folder, it will reopen the browser listing all the items of this folder. 
+If you try to create a file that already exists, it will simply open it. But what happens if you try to create a **folder** that already exists? Well it's going to show up a quick panel with the folders and the files listed. If you pick a file, it will open it. If you pick a folder, it will reopen the browser listing all the items of this folder.
 
 There is two more option. The first one is `..`, to go up of one folder, and the other one is: `create form here`. If you pick this option, it will simply reopen the input panel from your position in the browser.
 
@@ -102,6 +102,20 @@ For those examples, let's admit that you have the following structure.
 # Rename (`fm_rename`)
 
 There is not much to explain here.
+
+You can only rename **1** file at a time.
+
+If you put a slash in your name, it will automatically create a sub-folders to it, and then move the file. For example, if you try to rename a file like this: `hello/world.py` and your file is called `something.py`, it will create the folder `hello` (if it doesn't already exists) and then rename `something.py`.
+
+**Note**: If your name is `../hello.py`, it will move your file one folder above.
+
+# Move (`fm_move`)
+
+Much better to move items. You can move several item at a time. If they aren't in the same folder, the path shown in the input will be the common path they have. Once you'll move them, **they'll be in every cases in the same folder**.
+
+# Duplicate (`fm_duplicate`)
+
+You can duplicate folders and files, but, once again, one at a time.
 
 [auto-completion]: https://github.com/math2001/FileManager/wiki/Auto-Completion
 [type-of-path]: https://github.com/math2001/FileManager/wiki/type-of-path
