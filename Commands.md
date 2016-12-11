@@ -19,7 +19,7 @@ You should see an input at the bottom of sublime text. You can type a file name 
 If `folder` does not exists, then it will create it for you.
 If `file.py` exists, it will open it, otherwise it will create it, and then open it.
 
-## With a shortcut `ctrl+n`
+## With a shortcut `alt+n`
 
 When you use a shortcut, the plugin does not explicitly know from where you want to create. Here's how it **guesses**:
 
