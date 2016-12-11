@@ -117,5 +117,11 @@ Much better to move items. You can move several item at a time. If they aren't i
 
 You can duplicate folders and files, but, once again, one at a time.
 
+# Delete (`fm_delete`)
+
+File Manager doesn't delete permanently your files/folders, it only throws them to the bin.
+
+**Note**: When other commands needs to overwrite a file or a folders, they throw them to the bin *before* and then simply write.
+
 [auto-completion]: https://github.com/math2001/FileManager/wiki/Auto-Completion
 [type-of-path]: https://github.com/math2001/FileManager/wiki/type-of-path
