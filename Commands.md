@@ -142,5 +142,19 @@ File Manager doesn't delete permanently your files/folders, it only throws them 
 
 # Create from selection (`fm_create_from_selection`)
 
+As the name says, this command allows you to create a file from text. For example, in `html`, if you right click on the value of an `src` or `href` attribute, an option will appear called `Create <the path to you file>` (it will be shorten if it's too long). You don't even need to select anything.
+
+If you do select something, then it will propose you to create the file using the path you've selected.
+
+Here's an example:
+
+![FileManager::create_from_selection](img/create_from_selection.png)
+
+*Font: Droid Sans Mono; Theme: Boxy; Color Scheme: Boxy Yesterday*
+
+In every cases, the file will be created *from* the current file (so this command does not work if you're file is not saved on the disk).
+
+*For now, the "auto selection" only works in `HTML`. If you wish to see it added in others languages, just [submit a new issue]()*
+
 [auto-completion]: https://github.com/math2001/FileManager/wiki/Auto-Completion
 [type-of-path]: https://github.com/math2001/FileManager/wiki/type-of-path
