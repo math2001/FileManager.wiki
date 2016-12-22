@@ -21,9 +21,13 @@ This page will list every command available and explain what they do with *every
 
 # Create (`fm_create`)
 
+
+
 You can access it from 2 different ways:
 
 ## Right click on a file/folder in the side bar and choose `New`
+
+![FileManager::create from sidebar context menu](https://raw.githubusercontent.com/math2001/FileManager/master/gifs/create-multi.gif)
 
 With this option, you will create *from where you click*. If it was a file, you will create from its *containing folder*.
 
@@ -38,13 +42,13 @@ If `file.py` exists, it will open it, otherwise it will create it, and then open
 
 ## With a shortcut `alt+n`
 
-When you use a shortcut, the plugin does not explicitly know from where you want to create. Here's how it **guesses**:
+![FileManager::create from shortcut](https://raw.githubusercontent.com/math2001/FileManager/master/gifs/relative.gif)
 
+When you use a shortcut, the plugin does not explicitly know from where you want to create. Here's how it **guesses**:
 
 1. If there is some folders open in Sublime Text, it will create from the top one
 2. Otherwise, if there is file open, it will create from its containing folder
 3. Finally, it will choose `~` . You can change this fall back by adding to your settings the key `path_fallback` with the path you want
-
 
 > If there is some folders open in Sublime Text, it will create from the top one
 
@@ -58,6 +62,8 @@ If you want to select which folder you want to create from, you can just add thi
 
 You get the idea.
 
+**Note**: Watch out, they're "code lists", which means that they start from `0`. `0` is the first one, `1` is the second, `2` is the third, etc...
+
 ### Changing the `>`
 
 I personally don't like typing the `>`, because I have to move my hand a lot. So, I add an option to change it. For my part, I chose a space. The problem is that if I have the following structure:
@@ -70,14 +76,16 @@ samples/
     index.html
 ```
 
-And that I want to create a file in the folder `1 python`, I'm going to type something line this `1 python/afile.py`. But, it's going select in `samples`. So, you would have to explicitly say that you want to create from the first folder, so: `0 1 python/afile.py` would work.
+And that I want to create a file in the folder `1 python`, I'm going to type something line this `1 python/afile.py`. But, it's going select in `samples`. **So**, you would have to explicitly say that you want to create from the first folder, so: `0 1 python/afile.py` would work.
+
+But, it's not that much of a big deal, because you rarely get a folder starting with a number and then a space, and as you saw, the solution is really simple.
 
 Why isn't `>`  a problem to? On windows at least, you can not have a file are a folder that has `>` in it.
 
-So, if you want to change the symbol, add this to your settings user:
+So, if you want to change the symbol, add this to your settings user (it can be, of course, whatever you want):
 
 ```json
-"index_folder_separator": " " // whatever you want
+"index_folder_separator": " "
 ```
 
 ### Changing the default index
@@ -85,10 +93,12 @@ So, if you want to change the symbol, add this to your settings user:
 As I said earlier, the default index is `0`. You can change this by adding this to your settings
 
 ```json
-"default_index": 1 // for example
+"default_index": 1
 ```
 
-All the input that are created from File Manager has an auto completions system. If you want to learn more about about it, [here's the page dedicated to it][auto-completion]
+### The Auto Completion system
+
+All the input that are created from File Manager have an auto completions system. If you want to learn more about about it, [here's the page dedicated to it][Auto-Completion]
 
 ## The log in the status bar
 
@@ -109,6 +119,8 @@ If it is set to `false`, it will be disabled.
 If you try to create a file that already exists, it will simply open it. But what happens if you try to create a **folder** that already exists? Well it's going to show up a quick panel with the folders and the files listed. If you pick a file, it will open it. If you pick a folder, it will reopen the browser listing all the items of this folder.
 
 There is two more option. The first one is `..`, to go up of one folder, and the other one is: `create form here`. If you pick this option, it will simply reopen the input panel from your position in the browser.
+
+![FileManager the file browser](img/browser.png)
 
 ## Examples
 
