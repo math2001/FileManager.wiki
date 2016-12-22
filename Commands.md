@@ -7,6 +7,9 @@ This page will list every command available and explain what they do with *every
 - [Create \(`fm_create`\)](#create-fm_create)
     - [Right click on a file/folder in the side bar and choose `New`](#right-click-on-a-filefolder-in-the-side-bar-and-choose-new)
     - [With a shortcut `alt+n`](#with-a-shortcut-altn)
+        - [Changing the symbol \(`>`\)](#changing-the-symbol-)
+        - [Changing the default index](#changing-the-default-index)
+        - [The Auto Completion system](#the-auto-completion-system)
     - [The log in the status bar](#the-log-in-the-status-bar)
     - [The "browser"](#the-browser)
     - [Examples](#examples)
@@ -64,7 +67,7 @@ You get the idea.
 
 **Note**: Watch out, they're "code lists", which means that they start from `0`. `0` is the first one, `1` is the second, `2` is the third, etc...
 
-### Changing the `>`
+### Changing the symbol (`>`)
 
 I personally don't like typing the `>`, because I have to move my hand a lot. So, I add an option to change it. For my part, I chose a space. The problem is that if I have the following structure:
 
