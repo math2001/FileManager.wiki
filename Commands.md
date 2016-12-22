@@ -2,6 +2,23 @@ This page will list every command available and explain what they do with *every
 
 **Warning**: *this wiki is a work in progress. It is far from being completed.*
 
+<!-- MarkdownTOC -->
+
+- [Create \(`fm_create`\)](#create-fm_create)
+    - [Right click on a file/folder in the side bar and choose `New`](#right-click-on-a-filefolder-in-the-side-bar-and-choose-new)
+    - [With a shortcut `alt+n`](#with-a-shortcut-altn)
+    - [The log in the status bar](#the-log-in-the-status-bar)
+    - [The "browser"](#the-browser)
+    - [Examples](#examples)
+- [Rename \(`fm_rename`\)](#rename-fm_rename)
+- [Move \(`fm_move`\)](#move-fm_move)
+- [Duplicate \(`fm_duplicate`\)](#duplicate-fm_duplicate)
+- [Delete \(`fm_delete`\)](#delete-fm_delete)
+- [Create from selection \(`fm_create_from_selection`\)](#create-from-selection-fm_create_from_selection)
+
+<!-- /MarkdownTOC -->
+
+
 # Create (`fm_create`)
 
 You can access it from 2 different ways:
@@ -122,6 +139,8 @@ You can duplicate folders and files, but, once again, one at a time.
 File Manager doesn't delete permanently your files/folders, it only throws them to the bin.
 
 **Note**: When other commands needs to overwrite a file or a folders, they throw them to the bin *before* and then simply write.
+
+# Create from selection (`fm_create_from_selection`)
 
 [auto-completion]: https://github.com/math2001/FileManager/wiki/Auto-Completion
 [type-of-path]: https://github.com/math2001/FileManager/wiki/type-of-path
