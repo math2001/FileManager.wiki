@@ -154,7 +154,7 @@ Here's an example:
 
 In every cases, the file will be created *from* the current file (so this command does not work if you're file is not saved on the disk).
 
-*For now, the "auto selection" only works in `HTML`. If you wish to see it added in others languages, just [submit a new issue]()*
+*For now, the "auto selection" only works in `HTML`. If you wish to see it added in others languages, just [submit a new issue](https://github.com/math2001/FileManager/issues/new)*
 
 [auto-completion]: https://github.com/math2001/FileManager/wiki/Auto-Completion
 [type-of-path]: https://github.com/math2001/FileManager/wiki/type-of-path
