@@ -24,6 +24,10 @@ root/
 
 If you want to create a new script, you're going to have to type `scripts/coffee/mynewscript.coffee`. But, if you just type `sc` and then press <kbd>tab</kbd>, you'll see that `scripts/` automatically replace the `sc`, and you can type `co` press <kbd>tab</kbd>, `coffee` will replace the `co`. I say <q>replace</q> because it is case **insensitive**. If you type `ST`, it will replace it by `styles` (in lower case).
 
+Here's a little gif to show you:
+
+![FileManager: auto completion](imgs/auto-completion.gif)
+
 ### Options
 
 - `case_sensitive`: defines if the completion case sensitive. (default to `false`)
