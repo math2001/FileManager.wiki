@@ -143,6 +143,8 @@ If you put a slash in your name, it will automatically create a sub-folders to i
 
 Much better to move items. You can move several item at a time. If they aren't in the same folder, the path shown in the input will be the common path they have. Once you'll move them, **they'll be in every cases in the same folder**.
 
+To move a file, you're oblige to use the browser, because you have to choose a folder, so it will automatically pop up. But if you have a look, instead of having `[cmd]: create from here`, you have `[cmd]: move here`. As you probably guessed, you have to select this option to move your file/folder
+
 # Duplicate (`fm_duplicate`)
 
 You can duplicate folders and files, but, once again, one at a time.
