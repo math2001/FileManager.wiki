@@ -1,7 +1,5 @@
 This page will list every command available and explain what they do with *every single* options.
 
-**Warning**: *this wiki is a work in progress. It is far from being completed.*
-
 <!-- MarkdownTOC -->
 
 - [Create \(`fm_create`\)](#create-fm_create)
