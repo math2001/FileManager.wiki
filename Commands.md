@@ -27,7 +27,7 @@ You can access it from 2 different ways:
 
 ## Right click on a file/folder in the side bar and choose `New`
 
-![FileManager::create from sidebar context menu](https://raw.githubusercontent.com/math2001/FileManager/master/gifs/create-multi.gif)
+![FileManager::create from sidebar context menu](imgs/create-multi.gif)
 
 With this option, you will create *from where you click*. If it was a file, you will create from its *containing folder*.
 
@@ -42,7 +42,7 @@ If `file.py` exists, it will open it, otherwise it will create it, and then open
 
 ## With a shortcut `alt+n`
 
-![FileManager::create from shortcut](https://raw.githubusercontent.com/math2001/FileManager/master/gifs/relative.gif)
+![FileManager::create from shortcut](imgs/relative.gif)
 
 When you use a shortcut, the plugin does not explicitly know from where you want to create. Here's how it **guesses**:
 
@@ -120,7 +120,7 @@ If you try to create a file that already exists, it will simply open it. But wha
 
 There is two more option. The first one is `..`, to go up of one folder, and the other one is: `create form here`. If you pick this option, it will simply reopen the input panel from your position in the browser.
 
-![FileManager the file browser](img/browser.png)
+![FileManager the file browser](imgs/browser.png)
 
 ## Examples
 
@@ -160,7 +160,7 @@ If you do select something, then it will propose you to create the file using th
 
 Here's an example:
 
-![FileManager::create_from_selection](img/create_from_selection.png)
+![FileManager::create_from_selection](imgs/create_from_selection.png)
 
 *Font: Droid Sans Mono; Theme: Boxy; Color Scheme: Boxy Yesterday*
 
