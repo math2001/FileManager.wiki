@@ -10,6 +10,7 @@ This page will list every command available and explain what they do with *every
         - [The Auto Completion system](#the-auto-completion-system)
     - [The log in the status bar](#the-log-in-the-status-bar)
     - [The "browser"](#the-browser)
+    - [Templates](#templates)
     - [Examples](#examples)
 - [Rename \(`fm_rename`\)](#rename-fm_rename)
 - [Move \(`fm_move`\)](#move-fm_move)
@@ -21,7 +22,6 @@ This page will list every command available and explain what they do with *every
 
 
 # Create (`fm_create`)
-
 
 
 You can access it from 2 different ways:
@@ -120,6 +120,10 @@ If it is set to `false`, it will be disabled.
 If you try to create a file that already exists, it will simply open it. But what happens if you try to create a **folder** that already exists? Well it's going to show up a quick panel with the folders and the files listed. If you pick a file, it will open it. If you pick a folder, it will reopen the browser listing all the items of this folder.
 
 There is two more option. The first one is `..`, to go up of one folder, and the other one is: `create form here`. If you pick this option, it will simply reopen the input panel from your position in the browser.
+
+## Templates
+
+You can specify templates so that when you create a new file, the content will be the content of you template. For more information, see [the page dedicated to the templates](Templates)
 
 ![FileManager the file browser](imgs/browser.png)
 
