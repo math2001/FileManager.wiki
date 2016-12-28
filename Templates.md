@@ -1,4 +1,4 @@
-# Template
+## What is this?
 
 When you create a new file, a template is inserted. For now, FileManager chooses which template it should insert using the extension. If you're trying to create a `.py` file, it will look for a template that has the extension `.py`.
 
