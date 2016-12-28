@@ -1,3 +1,3 @@
 This documentation is being written.
 
-You definetly should have a look here: [commands](Commands)
+You definitely should have a look here: [commands](Commands)
