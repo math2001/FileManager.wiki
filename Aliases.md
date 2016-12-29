@@ -119,7 +119,21 @@ This is the good part. In your [settings](Settings), you can specify an option: 
 
 In the name, **do not specify the prefixing `$`**. It won't work otherwise.
 
-In your alias' value, you can use other aliases. And those aliases can use others, etc... It's recursive, there is no limit. **So watch out for the infinite loop!**
+In your alias' value, you can use other aliases. And those aliases can use others, etc... It's recursive, there's no limit (almost). 
+
+
+```js
+"aliases": {
+    "st": "$packages", // because being lazy is the first quality of a programmer
+    "stu": "$st/User",
+}
+```
+
+You see? It's fairly simple, but it saves (at least for me) a fair bit of time! (because I love looking having a look at the plugins code, okay, but I'm sure you'll find a use too!)
+
+### Watch out for the infinite loop!
+
+Because aliases can "call" each other, it can make an infinite loop... And you don't want this.
 
 #### An example of infinite loop
 
@@ -130,7 +144,14 @@ In your alias' value, you can use other aliases. And those aliases can use other
 }
 ```
 
-As you can see, they're going to call each other over and over again. So, you'll have to restart Sublime Text, remove this infinite loop, and you'll be good.
+As you can see, they're going to call each other over and over again. So, an error message will pop up, telling you that there's been an infinite loop, and you need to check your aliases. It will also open your default browser right here. If you want to disable this last behaviour, add this to your [settings](Settings):
+
+```json
+"open_help_on_alias_infinite_loop": false,
+```
+
+*Note: the limit is 100. If there is more than 100 recursions, it will stop, and show up the error message, as explained earlier.*
+
 
 Watch out for the viscous ones! This one is fairly simple, there's only 2 steps. But here's a not-so-well-intentioned:
 
@@ -144,12 +165,3 @@ Watch out for the viscous ones! This one is fairly simple, there's only 2 steps.
 ```
 
 ### Wait! Wait! Using aliases in other aliases isn't just bad
-
-```js
-"aliases": {
-    "st": "$packages", // because being lazy is the first quality of a programmer
-    "stu": "$st/User",
-}
-```
-
-You see? It's fairly simple, but it saves (at least for me) a fair bit of time! (because I love looking having a look at the plugins code, okay, but I'm sure you'll find a use too!)
