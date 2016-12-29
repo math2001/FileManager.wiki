@@ -163,5 +163,3 @@ Watch out for the viscous ones! This one is fairly simple, there's only 2 steps.
     "forth": "loop $first"
 }
 ```
-
-### Wait! Wait! Using aliases in other aliases isn't just bad
