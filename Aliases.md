@@ -131,7 +131,7 @@ In your alias' value, you can use other aliases. And those aliases can use other
 
 You see? It's fairly simple, but it saves (at least for me) a fair bit of time! (because I love looking having a look at the plugins code, okay, but I'm sure you'll find a use too!)
 
-### Watch out for the infinite loop!
+### Watch out for infinite loops!
 
 Because aliases can "call" each other, it can make an infinite loop... And you don't want this.
 
