@@ -8,4 +8,4 @@ On window, paths looks bad, and are not agreeable to type. On, Linux, it's diffe
 | `C:\Users\math\here` | `C:\Users\math\here`                  |
 
 
-For now, that's all (aliases are coming!)
+You'd like to use aliases? Have a look at the [aliases page](Aliases) then!
