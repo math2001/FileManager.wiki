@@ -1,6 +1,6 @@
 ## Why should I use aliases?
 
-For example, if you'd like to create file in the Sublime Text packages directory, on window, you'd have to type `~/AppData/Roaming/Sublime Text 3/Packages` and then, the name/path of your file. Because you have access to aliases
+For example, if you'd like to create file in the Sublime Text packages directory, on window, you'd have to type `~/AppData/Roaming/Sublime Text 3/Packages` and then, the name/path of your file. Because you have access to those aliases
 
 |      Alias Name     |                              Value (changes, that's the good part :wink:)                             |
 |---------------------|-------------------------------------------------------------------------------------------------------|
@@ -18,7 +18,9 @@ For example, if you'd like to create file in the Sublime Text packages directory
 | `project`           | `C:\Users\math\AppData\Roaming\Sublime Text 3\Packages\User\Projects\FileManagerDocs.sublime-project` |
 | `platform`          | `Windows`                                                                                             |
 
-Here are all the aliases you have access to by default when you use the input of FileManager.
+You can just type `$packages/` and your file/path! Sounds good? Then keep reading!
+
+So, the table above shows all the aliases you have access to by default when you use the input of FileManager.
 
 Here, the values are the ones I get when, as you can see, I'm editing this page (`Aliases.md`), I'm on Windows, the project name is `FileManagerDocs.sublime-project` etc...
 
@@ -93,7 +95,7 @@ You can nest them, like so: `${var1:${var2:default}}`.
 
 ## Much to complicated
 
-For the default value, and the nested value, I don't see *any* use of this when you have to create a file. You know which aliases you have access to, so... I told you this just so that you're aware that it exists, and you can use it, not because in this case, it's useful.
+For the default value, and the nested value, I don't see *any* use of this when you have to create a file. You know which aliases you have access to, so... I told you this just so that you're aware that it exists, and you can use it, not because in this case it's useful.
 
 ## Real example
 
@@ -130,7 +132,7 @@ In your alias' value, you can use other aliases. And those aliases can use other
 
 As you can see, they're going to call each other over and over again. So, you'll have to restart Sublime Text, remove this infinite loop, and you'll be good.
 
-Watch out for the viscous ones! This one is fairly simple, there's only 2 steps. 
+Watch out for the viscous ones! This one is fairly simple, there's only 2 steps. But here's a not-so-well-intentioned:
 
 ```json
 "aliases": {
@@ -140,3 +142,14 @@ Watch out for the viscous ones! This one is fairly simple, there's only 2 steps.
     "forth": "loop $first"
 }
 ```
+
+### Wait! Wait! Using aliases in other aliases isn't just bad
+
+```js
+"aliases": {
+    "st": "$packages", // because being lazy is the first quality of a programmer
+    "stu": "$st/User",
+}
+```
+
+You see? It's fairly simple, but it saves (at least for me) a fair bit of time! (because I love looking having a look at the plugins code, okay, but I'm sure you'll find a use too!)
