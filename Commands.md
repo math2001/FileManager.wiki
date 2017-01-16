@@ -17,6 +17,11 @@ This page will list every command available and explain what they do with *every
 - [Duplicate \(`fm_duplicate`\)](#duplicate-fm_duplicate)
 - [Delete \(`fm_delete`\)](#delete-fm_delete)
 - [Create from selection \(`fm_create_from_selection`\)](#create-from-selection-fm_create_from_selection)
+- [Open in browser \(`fm_open_in_browser`\)](#open-in-browser-fm_open_in_browser)
+        - [Examples](#examples-1)
+    - [Open Terminal Here \(`fm_open_terminal`\)](#open-terminal-here-fm_open_terminal)
+        - [On other platform](#on-other-platform)
+- [Open In Explorer \(`fm_open_in_explorer`\)](#open-in-explorer-fm_open_in_explorer)
 
 <!-- /MarkdownTOC -->
 
@@ -32,7 +37,7 @@ You can access it from 2 different ways:
 
 With this option, you will create *from where you click*. If it was a file, you will create from its *containing folder*.
 
-You should see an input at the bottom of sublime text. You can type a file name or a path, and it will create it for you. You can use what I call [user friendly path][type-of-path]
+You should see an input at the bottom of sublime text. You can type a file name or a path, and it will create it for you. You can use what I call [user friendly path],[type-of-path]
 
 ##### Example:
 
@@ -99,7 +104,7 @@ As I said earlier, the default index is `0`. You can change this by adding this 
 
 ### The Auto Completion system
 
-All the input that are created from File Manager have an auto completions system. If you want to learn more about about it, [here's the page dedicated to it][Auto-Completion]
+All the input that are created from File Manager have an auto completions system. If you want to learn more about about it, [here's the page dedicated to it],[Auto-Completion]
 
 ## The log in the status bar
 
@@ -107,10 +112,10 @@ As you probably noticed, when you create a file, there is in the side bar a mess
 
 `Creating at <path>`
 
-And the path is in *computer friendly form* ([more info][type-of-path]), but you can change it so it is in a *user friendly form*.
+And the path is in *computer friendly form* ([more info],[type-of-path]), but you can change it so it is in a *user friendly form*.
 
 ```json
-"log_in_status_bar": "user" // either "computer", "user", or false
+"log_in_status_bar": "user", // either "computer", "user", or false
 ```
 
 If it is set to `false`, it will be disabled.
@@ -175,5 +180,102 @@ In every cases, the file will be created *from* the current file (so this comman
 
 *For now, the "auto selection" only works in `HTML`. If you wish to see it added in others languages, just [submit a new issue](https://github.com/math2001/FileManager/issues/new)*
 
+# Open in browser (`fm_open_in_browser`)
+
+This command opens up the selected file in the default browser. You can run it from the command palette: `File Manager: Open In Browser`, it'll open the current file. You can also run it from the Side Bar: it'll open the selected file.
+
+It also, kind of *overwrites* the default `Open in browser` option in the context menu (in fact, it hides default command, and shows the FileManager's command). Now, you might be wondering:
+
+> Why do an other command, while an other one exists?
+
+Well, this one is better :smile:. Here's how: *it takes into account a global setting* `url`
+
+An example's a great way to explain how it works (in `MyProject.sublime-project`):
+
+```json
+{
+    "folders": [
+        {
+            "path": "C:/wamp/www/MyAwesomeWebsite/"
+        }
+    ],
+    "settings": {
+        "url": "http://localhost/MyAwesomeWebsite/"
+    }
+}
+```
+
+Now, when you're going to open a file that is in the the folder `C:/wamp/www/MyAwesomeWebsite/`, it'll simply replace this part with the `url` value (here `http://localhost/MyAwesomeWebsite/`)
+
+### Examples
+
+- `C:/wamp/www/MyAwesomeWebsite/index.html` → `http://localhost/MyAwesomeWebsite/` (it's clever, it removes the `index.html`)
+- `C:/wamp/www/MyAwesomeWebsite/index.php` → `http://localhost/MyAwesomeWebsite/`
+- `C:/wamp/www/MyAwesomeWebsite/sub-folder/file.php` → `http://localhost/MyAwesomeWebsite/sub-folder/file.php`
+
+## Open Terminal Here (`fm_open_terminal`)
+
+It opens up the terminal in the selected folder (or the folder of the current file if you open it from the command palette). You can configure what's happening in your Filemanager's settings (*Preferences → Packages Settings → FileManager*).
+
+You can add a setting called `terminals`. Here's the format:
+
+```json
+{
+    "terminals": [
+        {
+            "name": "terminal name",
+            "cmd": ["the", "command", "to", "open"]
+        },
+        {
+            "name": "An other Terminal",
+            "cmd": ["terminal", "--new_tab", "$cwd"]
+        }
+    ]
+}
+```
+
+In the `cmd` key, you have one variable: `$cwd`. It'll be replaced by the *current working dir* (the folder from which the command will be run).
+
+So, for example, on Windows, here's what you could do:
+
+```json
+{
+    "terminals": [
+        {
+            "name": "Cmder",
+            "cmd": ["C:/cmder/cmder.exe", "/SINGLE", "$cwd"]
+        },
+        {
+            "name": "CMD",
+            "cmd": ["cmd"]
+        }
+    ]
+}
+```
+
+### On other platform
+
+If you're on mac, it might be a bit harder. Why? Because I don't have a Mac, so I can try to see if what I'm going to tell you is actualy working. Here's what I found:
+
+`open -a Terminal` should open a new terminal. So, here's the config I'd recommend using:
+
+```json
+{
+    "terminals": [
+        {
+            "name": "Terminal",
+            "cmd": ["open", "-a", "Terminal"]
+        }
+    ]
+}
+```
+
+If you're using a Mac, and you found a solution (or you'd like to contribute to this repo), then please [raise an issue][new-issue].
+
+# Open In Explorer (`fm_open_in_explorer`)
+
+This command simply opens the selected item(s) in your file explorer (or finder if you're on mac). It'll open the current file if it's run from the command palette.
+
 [auto-completion]: https://github.com/math2001/FileManager/wiki/Auto-Completion
 [type-of-path]: https://github.com/math2001/FileManager/wiki/type-of-path
+[new-issue]: https://github.com/math2001/FileManager/issues/new
