@@ -28,7 +28,6 @@ This page will list every command available and explain what they do with *every
 
 # Create (`fm_create`)
 
-
 You can access it from 2 different ways:
 
 ## Right click on a file/folder in the side bar and choose `New`
