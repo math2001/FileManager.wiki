@@ -1,1 +1,0 @@
-I've created this plugin to be **optimized**, so you can save time. If, in any way, you have an idea that could improve File Manager, please submit an issue. 😉 
